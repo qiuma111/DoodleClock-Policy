@@ -11,6 +11,8 @@
 - 项目主页：https://qiuma111.github.io/DoodleClock-Policy/
 - 用户服务协议：https://qiuma111.github.io/DoodleClock-Policy/terms.html
 - 隐私政策：https://qiuma111.github.io/DoodleClock-Policy/privacy.html
+- Terms of Service：https://qiuma111.github.io/DoodleClock-Policy/terms-en.html
+- Privacy Policy：https://qiuma111.github.io/DoodleClock-Policy/privacy-en.html
 
 ## 核心功能
 
@@ -29,6 +31,8 @@
 
 - [用户服务协议](./terms.html)
 - [隐私政策](./privacy.html)
+- [Terms of Service](./terms-en.html)
+- [Privacy Policy](./privacy-en.html)
 
 ## 隐私摘要
 
